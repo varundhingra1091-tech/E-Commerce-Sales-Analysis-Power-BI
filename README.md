@@ -31,7 +31,11 @@ This project involves analyzing e-commerce sales data using Power BI to understa
 ## Project Objective
 The goal of this project was to practice data cleaning, data analysis, and dashboard creation using Power BI and turn raw sales data into useful business insights.
 
+## Dashboard Preview
 
+### E-Commerce Sales Dashboard
+
+![Power BI Dashboard](Dashboard-Screenshots/dashboard-overview.png)
 
 Aspiring Data Analyst interested in data analysis, business intelligence, and data visualization.
 
